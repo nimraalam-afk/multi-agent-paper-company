@@ -1,0 +1,21 @@
+request_id,request_date,fulfilled,quote_total,cash_changed,cash_balance,inventory_value,response
+1,2025-04-01,True,114.0,True,45173.7,4820.3,"Your order has been successfully fulfilled. The quote total is $114.00 and it will be delivered by April 15, 2025."
+2,2025-04-03,True,118.75,True,45217.45,4820.3,"Your order has been successfully processed. You will receive the supplies by April 15, 2025."
+3,2025-04-04,False,468.0,False,45217.45,4820.3,"We appreciate your interest in ordering paper for your upcoming conference. However, the order cannot be fulfilled as the requested quantity of A4 paper exceeds our fulfillment limit and we are unable to supply Standard copy paper. The quoted total for your order was $468.00."
+4,2025-04-05,True,25.0,True,45236.45,4805.3,"Your order for 500 sheets of high-quality, recycled cardstock and 250 sheets of A4 size printer paper is confirmed. The total quote is $25.0, and delivery is scheduled for April 15, 2025."
+5,2025-04-05,True,45.5,True,45281.5,4760.55,Your order has been successfully fulfilled. The quote total is $45.50.
+6,2025-04-06,True,69.3,True,45304.600000000006,4760.55,"Your order has been successfully processed and will be delivered by April 15, 2025."
+7,2025-04-07,False,52.25,False,45304.600000000006,4760.55,"We have prepared a quote for part of your request, which includes A4 paper and Cardstock. Unfortunately, we cannot fulfill the entire order as some items are currently unavailable."
+8,2025-04-07,False,900.0,False,45304.600000000006,4760.55,"Unfortunately, we cannot fulfill your order due to insufficient stock of the requested items. However, your quote total is $900.0 after a 10% discount."
+9,2025-04-07,False,52.72,False,45304.600000000006,4760.55,We cannot fulfill your order due to insufficient inventory.
+13,2025-04-08,False,90.0,False,45304.600000000006,4760.55,"We cannot fulfill your order for 500 sheets of A4 printing paper and 200 sheets of cardstock due to low stock. However, the total quote for the requested items is $90.0 after applying a discount."
+12,2025-04-08,True,51.3,True,45323.50000000001,4760.55,"Your order has been successfully processed. The total quote is $51.30. Delivery is expected by April 12, 2025."
+10,2025-04-08,True,157.5,True,45398.44,4723.15,"Your order for 500 sheets of high-quality glossy paper and 300 sheets of sturdy cardstock has been successfully placed and will be delivered by April 15, 2025."
+11,2025-04-08,True,342.0,True,45512.44,4723.15,Your order has been fulfilled! The total quote for your order is $342.0. We will ensure delivery by the deadline of 2025-04-15.
+14,2025-04-09,False,742.5,False,45512.44,4723.15,"Thank you for your order request. The total quote is $742.50 after discount. Unfortunately, we cannot fulfill your order due to insufficient stock for some items."
+15,2025-04-12,False,450.0,False,45512.44,4723.15,"We are unable to fulfill your order as the requested quantity of colored paper exceeds our fulfillment limit. However, the quote for the available items is $450.0 after a discount."
+16,2025-04-13,False,53.1,False,45512.44,4723.15,"Unfortunately, we are unable to fulfill your order. However, we can offer you a quote of $53.10."
+17,2025-04-14,False,234.0,False,45512.44,4723.15,"Thank you for your order request. Your requested items have been quoted with a total of $234.0 after discount. However, we cannot fulfill your order as some items are unavailable in time for your requested delivery date."
+18,2025-04-14,False,153.0,False,45512.44,4723.15,We are unable to fulfill your order at this time due to stock limitations.
+19,2025-04-15,False,1098.0,False,45512.44,4723.15,We are unable to fulfill your order at this time due to stock constraints.
+20,2025-04-17,False,675.0,False,45512.44,4723.15,"Unfortunately, we cannot fulfill your order due to availability issues with the flyers. Your quote total is $675 after applying the discount. Please review and let us know if you'd like to place a different order."
